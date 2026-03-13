@@ -1,0 +1,22 @@
+[project]
+name = "ai-email-assistant"
+version = "0.1.0"
+description = "AI assistant for automated email replies with Notion CRM sync and Brevo sending"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40.0",
+  "notion-client>=2.2.1",
+  "requests>=2.32.3",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.2"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
